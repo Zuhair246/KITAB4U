@@ -60,7 +60,7 @@ const loadHomePage = async (req,res) => {
                                             books: productData,
                                             });
     }catch (error) {
-        const err = new Error("Server error in loading Home Page")
+        console.error('Actual error:', error);
         throw err;
     }
 }
